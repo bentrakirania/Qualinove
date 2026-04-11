@@ -1,0 +1,24 @@
+streamlit
+pymongo
+dnspython
+pymupdf
+requests
+python-docx
+google-api-python-client
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+mcp
+# ── LangGraph agent deps ──────────────────────────────────
+langgraph
+openai
+Pillow
+easyocr
+typing-extensions
+transformers
+torch
+torchvision
